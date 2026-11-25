@@ -4,7 +4,8 @@ pipeline {
             // Match the tag version to your @playwright/test version in package.json
             image 'mcr.microsoft.com/playwright:v1.64.1-noble'
             // --ipc=host prevents Chromium from crashing due to limited /dev/shm memory in Docker
-            args '--ipc=host'
+            // -u root prevents macOS UID 501 mismatch errors inside the Linux container
+            args '--ipc=host -u root'
         }
     }
 

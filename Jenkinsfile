@@ -13,6 +13,7 @@ pipeline {
         stage('Run Playwright Tests in Docker') {
             steps {
                 script {
+                    def imageName = 'mcr.microsoft' + '.com/playwright:v1.64.1-noble'
                     def testCmd = (params.TEST_TAG == 'ALL')
                         ? 'npx playwright test'
                         : "npx playwright test --grep='${params.TEST_TAG}'"
@@ -21,7 +22,7 @@ pipeline {
                         rm -rf allure-results allure-report
                         docker run --rm --ipc=host -u root \
                           -v "\${WORKSPACE}:/work" -w /work \
-                          ://microsoft.com \
+                          ${imageName} \
                           bash -c "npm ci && ${testCmd}"
                     """
                 }

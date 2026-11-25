@@ -12,12 +12,13 @@ pipeline {
         // The first item in the list is the default value
         choice(
             name: 'TEST_TAG',
-            choices: ['@Web', '@Smoke', '@Regression', 'ALL'],
+            choices: ['@Web', '@API', '@Smoke', '@Regression', 'ALL'],
             description: 'Select the test tag to execute'
         )
     }
 
-    stage('Clean & Install Dependencies') {
+    stages {
+        stage('Clean & Install Dependencies') {
             steps {
                 sh 'rm -rf allure-results allure-report'
                 sh 'npm ci'
@@ -26,10 +27,12 @@ pipeline {
 
         stage('Run Playwright Tests') {
             steps {
-                if (params.TEST_TAG == 'ALL'){
-                    sh 'npx playwright test'
-                }else{
-                    sh "npx playwright test --grep='${params.TEST_TAG}'"
+                script {
+                    if (params.TEST_TAG == 'ALL') {
+                        sh 'npx playwright test'
+                    } else {
+                        sh "npx playwright test --grep='${params.TEST_TAG}'"
+                    }
                 }
             }
         }

@@ -1,13 +1,5 @@
 pipeline {
-    agent {
-        docker {
-            // Match the tag version to your @playwright/test version in package.json
-            image 'mcr.microsoft.com/playwright:v1.64.1-noble'
-            // --ipc=host prevents Chromium from crashing due to limited /dev/shm memory in Docker
-            // -u root prevents macOS UID 501 mismatch errors inside the Linux container
-            args '--ipc=host -u root'
-        }
-    }
+    agent any
 
     parameters {
         // The first item in the list is the default value
@@ -19,20 +11,17 @@ pipeline {
     }
 
     stages {
-        stage('Clean & Install Dependencies') {
-            steps {
-                sh 'rm -rf allure-results allure-report'
-                sh 'npm ci'
-            }
-        }
-
-        stage('Run Playwright Tests') {
+        stage('Run Playwright Tests in Docker') {
             steps {
                 script {
-                    if (params.TEST_TAG == 'ALL') {
-                        sh 'npx playwright test'
-                    } else {
-                        sh "npx playwright test --grep='${params.TEST_TAG}'"
+                    docker.image('mcr.microsoft.com/playwright:v1.64.1-noble').inside('--ipc=host -u root') {
+                        sh 'rm -rf allure-results allure-report'
+                        sh 'npm ci'
+                        if (params.TEST_TAG == 'ALL') {
+                            sh 'npx playwright test'
+                        } else {
+                            sh "npx playwright test --grep='${params.TEST_TAG}'"
+                        }
                     }
                 }
             }

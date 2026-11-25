@@ -2,10 +2,9 @@ pipeline {
     agent any
 
     parameters {
-        // The first item in the list is the default value
         choice(
             name: 'TEST_TAG',
-            choices: ['@Web', '@API', '@Smoke', '@Regression', 'ALL'],
+            choices: ['@Web', '@Smoke', '@Regression', 'ALL'],
             description: 'Select the test tag to execute'
         )
     }
@@ -14,15 +13,17 @@ pipeline {
         stage('Run Playwright Tests in Docker') {
             steps {
                 script {
-                    docker.image('mcr.microsoft.com/playwright:v1.64.1-noble').inside('--ipc=host -u root') {
-                        sh 'rm -rf allure-results allure-report'
-                        sh 'npm ci'
-                        if (params.TEST_TAG == 'ALL') {
-                            sh 'npx playwright test'
-                        } else {
-                            sh "npx playwright test --grep='${params.TEST_TAG}'"
-                        }
-                    }
+                    def testCmd = (params.TEST_TAG == 'ALL')
+                        ? 'npx playwright test'
+                        : "npx playwright test --grep='${params.TEST_TAG}'"
+
+                    sh """
+                        rm -rf allure-results allure-report
+                        docker run --rm --ipc=host -u root \
+                          -v "\${WORKSPACE}:/work" -w /work \
+                          ://microsoft.com \
+                          bash -c "npm ci && ${testCmd}"
+                    """
                 }
             }
         }
@@ -30,7 +31,6 @@ pipeline {
 
     post {
         always {
-            // Generate and attach the Allure report to the Jenkins build
             allure([
                 includeProperties: false,
                 jdk: '',

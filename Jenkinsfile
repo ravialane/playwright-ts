@@ -4,7 +4,7 @@ pipeline {
     parameters {
         choice(
             name: 'TEST_TAG',
-            choices: ['@Web', '@Smoke', '@Regression', 'ALL'],
+            choices: ['@Web', '@API', '@Smoke', '@Regression', 'ALL'],
             description: 'Select the test tag to execute'
         )
     }
@@ -13,7 +13,7 @@ pipeline {
         stage('Run Playwright Tests in Docker') {
             steps {
                 script {
-                    def imageName = 'mcr.microsoft' + '.com/playwright:v1.64.1-noble'
+                    def imageName = 'mcr.microsoft' + '.com/playwright:v1.65.1-noble'
                     def testCmd = (params.TEST_TAG == 'ALL')
                         ? 'npx playwright test'
                         : "npx playwright test --grep='${params.TEST_TAG}'"

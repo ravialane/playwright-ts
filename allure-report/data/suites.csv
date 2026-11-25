@@ -1,0 +1,7 @@
+"Status","Start Time","Stop Time","Duration in ms","Parent Suite","Suite","Sub Suite","Test Class","Test Method","Name","Description"
+"passed","Wed Nov 25 16:42:33 IST 2026","Wed Nov 25 16:42:34 IST 2026","990","chromium","web_api_part1.spec.js","","","","@Web @API web api login test",""
+"passed","Wed Nov 25 16:42:32 IST 2026","Wed Nov 25 16:42:35 IST 2026","2968","chromium","uibasics.spec.js","","","","@Web Window handles",""
+"passed","Wed Nov 25 16:42:29 IST 2026","Wed Nov 25 16:42:30 IST 2026","902","chromium","uibasics.spec.js","","","","@Web My playwright test without browser context",""
+"passed","Wed Nov 25 16:42:29 IST 2026","Wed Nov 25 16:42:30 IST 2026","611","chromium","uibasics.spec.js","","","","@Web My first playwright test with browser context",""
+"passed","Wed Nov 25 16:42:29 IST 2026","Wed Nov 25 16:42:37 IST 2026","8474","chromium","uibasics.spec.js","","","","@Web My first test with locators and actions",""
+"passed","Wed Nov 25 16:42:29 IST 2026","Wed Nov 25 16:42:33 IST 2026","3766","chromium","uibasics.spec.js","","","","@web UI controls",""

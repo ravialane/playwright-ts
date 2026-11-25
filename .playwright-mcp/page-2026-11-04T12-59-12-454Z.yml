@@ -1,0 +1,369 @@
+- generic [active] [ref=f3e1]:
+  - generic:
+    - generic:
+      - link "Skip to main content" [ref=f3e2] [cursor=pointer]
+      - link "Accessibility help" [ref=f3e3] [cursor=pointer]:
+        - /url: https://support.google.com/websearch/answer/181196?hl=en-IN
+  - generic [ref=f3e8]:
+    - search [ref=f3e9]:
+      - generic [ref=f3e11]:
+        - link "Go to Google Home" [ref=f3e13] [cursor=pointer]:
+          - /url: https://www.google.com/webhp?hl=en&sa=X&ved=2ahUKEwiv8oOQr-6XAxULg-EIHa0DLhsQPHoECAYQBA
+        - generic [ref=f3e22]:
+          - combobox "Search" [ref=f3e24]: Latest India news Latest India news
+          - generic [ref=f3e25]:
+            - button "Clear" [ref=f3e29] [cursor=pointer]
+            - generic [ref=f3e34]:
+              - button "Search by voice" [ref=f3e37] [cursor=pointer]
+              - button "Search by image" [ref=f3e42] [cursor=pointer]
+    - generic [ref=f3e45]:
+      - button "Settings" [ref=f3e47] [cursor=pointer]
+      - button "Share" [ref=f3e52] [cursor=pointer]
+      - generic [ref=f3e58]:
+        - button "Google apps" [ref=f3e60] [cursor=pointer]
+        - link "Sign in" [ref=f3e65] [cursor=pointer]:
+          - /url: https://accounts.google.com/ServiceLogin?hl=en&passive=true&continue=https://www.google.com/search%3Fq%3DLatest%2BIndia%2Bnews%26sca_esv%3Da41d93578e177fba%26sxsrf%3DAKL5yDifvdckv9MM_rc5srAhCqJ1PXvr4A%253A1793797128013%26source%3Dhp%26ei%3DByzratiwPOnA1e8PrLWymA0%26iflsig%3DAHSINFcAAAAAaus6GGMaYQwb-F1LWk-5K7SKePlRUtTz%26ved%3D2ahUKEwiY0POEr-6XAxVpYPUHHayaDNMQ4dUDegQIABAd%26uact%3D5%26oq%3DLatest%2BIndia%2Bnews%26gs_lp%3DEgdnd3Mtd2l6IhFMYXRlc3QgSW5kaWEgbmV3c0gaUABYAHAAeACQAQCYAQCgAQCqAQC4AQPIAQD4AQGYAgCgAgCYAwCSBwCgBwCyBwC4BwDCBwDIBwCACAE%26sclient%3Dgws-wiz%26sei%3DHyzrav2OCoeohvcPmYbBmAc&ec=futura_srp_og_si_72236_p
+  - generic [ref=f3e67]:
+    - navigation [ref=f3e73]:
+      - generic [ref=f3e79]:
+        - list [ref=f3e80]:
+          - listitem [ref=f3e81]:
+            - link "AI Mode" [ref=f3e84] [cursor=pointer]:
+              - /url: /search?q=Latest+India+news&sca_esv=a41d93578e177fba&sxsrf=AKL5yDiMOefTtmlYsuRSs2Ome-XYbGkBeg:1793797151332&udm=50&source=hp&fbs=ACAhTvwdifjn2dKXmjtOfBxVFl_knnWYU4MUFitX9-OI9PCrsnjtPqWSfK1qYnq05Mqn3QJu70ZANNJlrQz9iyRymmcXfqEar9b9GOSxE2d6NVMheRmu5fT4n9Hg4nM237kZw7SErylAQ04QahguuT1tSU2N5jCEDi7Q_7hAaBXquvd-LyS1jT08HAZOF-P69mvxxz4v65vxL6AkLbS-DmEWjp2dFPD_KA&vsint=&aep=1&ntc=1&cs=0&sa=X&ved=2ahUKEwiv8oOQr-6XAxULg-EIHa0DLhsQ2J8OegQIERAD
+          - listitem [ref=f3e88]:
+            - link "All" [disabled] [ref=f3e89]
+          - listitem [ref=f3e92]:
+            - link "News" [ref=f3e93] [cursor=pointer]:
+              - /url: /search?sca_esv=a41d93578e177fba&sxsrf=AKL5yDiMOefTtmlYsuRSs2Ome-XYbGkBeg:1793797151332&q=Latest+India+news&tbm=nws&source=lnms&fbs=ACAhTvwdifjn2dKXmjtOfBxVFl_knnWYU4MUFitX9-OI9PCrsnjtPqWSfK1qYnq05Mqn3QJu70ZANNJlrQz9iyRymmcXfqEar9b9GOSxE2d6NVMheRmu5fT4n9Hg4nM237kZw7SErylAQ04QahguuT1tSU2N5jCEDi7Q_7hAaBXquvd-LyS1jT08HAZOF-P69mvxxz4v65vxL6AkLbS-DmEWjp2dFPD_KA&sa=X&ved=2ahUKEwiv8oOQr-6XAxULg-EIHa0DLhsQ0pQJegQIFxAB
+          - listitem [ref=f3e96]:
+            - link "Videos" [ref=f3e97] [cursor=pointer]:
+              - /url: /search?sca_esv=a41d93578e177fba&sxsrf=AKL5yDiMOefTtmlYsuRSs2Ome-XYbGkBeg:1793797151332&udm=vids&fbs=ACAhTvwdifjn2dKXmjtOfBxVFl_knnWYU4MUFitX9-OI9PCrsnjtPqWSfK1qYnq05Mqn3QJu70ZANNJlrQz9iyRymmcXfqEar9b9GOSxE2d6NVMheRmu5fT4n9Hg4nM237kZw7SErylAQ04QahguuT1tSU2N5jCEDi7Q_7hAaBXquvd-LyS1jT08HAZOF-P69mvxxz4v65vxL6AkLbS-DmEWjp2dFPD_KA&q=Latest+India+news&sa=X&ved=2ahUKEwiv8oOQr-6XAxULg-EIHa0DLhsQtKgLegQIFhAB
+          - listitem [ref=f3e100]:
+            - link "Short videos" [ref=f3e101] [cursor=pointer]:
+              - /url: /search?sca_esv=a41d93578e177fba&sxsrf=AKL5yDiMOefTtmlYsuRSs2Ome-XYbGkBeg:1793797151332&udm=short_vids&fbs=ACAhTvwdifjn2dKXmjtOfBxVFl_knnWYU4MUFitX9-OI9PCrsnjtPqWSfK1qYnq05Mqn3QJu70ZANNJlrQz9iyRymmcXfqEar9b9GOSxE2d6NVMheRmu5fT4n9Hg4nM237kZw7SErylAQ04QahguuT1tSU2N5jCEDi7Q_7hAaBXquvd-LyS1jT08HAZOF-P69mvxxz4v65vxL6AkLbS-DmEWjp2dFPD_KA&q=Latest+India+news&sa=X&ved=2ahUKEwiv8oOQr-6XAxULg-EIHa0DLhsQs6gLegQIFBAB
+          - listitem [ref=f3e104]:
+            - link "Images" [ref=f3e105] [cursor=pointer]:
+              - /url: /search?sca_esv=a41d93578e177fba&sxsrf=AKL5yDiMOefTtmlYsuRSs2Ome-XYbGkBeg:1793797151332&udm=2&fbs=ACAhTvwdifjn2dKXmjtOfBxVFl_knnWYU4MUFitX9-OI9PCrsnjtPqWSfK1qYnq05Mqn3QJu70ZANNJlrQz9iyRymmcXfqEar9b9GOSxE2d6NVMheRmu5fT4n9Hg4nM237kZw7SErylAQ04QahguuT1tSU2N5jCEDi7Q_7hAaBXquvd-LyS1jT08HAZOF-P69mvxxz4v65vxL6AkLbS-DmEWjp2dFPD_KA&q=Latest+India+news&sa=X&ved=2ahUKEwiv8oOQr-6XAxULg-EIHa0DLhsQtKgLegQIFRAB
+          - listitem [ref=f3e108]:
+            - link "Forums" [ref=f3e109] [cursor=pointer]:
+              - /url: /search?sca_esv=a41d93578e177fba&sxsrf=AKL5yDiMOefTtmlYsuRSs2Ome-XYbGkBeg:1793797151332&udm=forums&fbs=ACAhTvwdifjn2dKXmjtOfBxVFl_knnWYU4MUFitX9-OI9PCrsnjtPqWSfK1qYnq05Mqn3QJu70ZANNJlrQz9iyRymmcXfqEar9b9GOSxE2d6NVMheRmu5fT4n9Hg4nM237kZw7SErylAQ04QahguuT1tSU2N5jCEDi7Q_7hAaBXquvd-LyS1jT08HAZOF-P69mvxxz4v65vxL6AkLbS-DmEWjp2dFPD_KA&q=Latest+India+news&sa=X&ved=2ahUKEwiv8oOQr-6XAxULg-EIHa0DLhsQs6gLegQIExAB
+          - listitem [ref=f3e112]:
+            - button [ref=f3e113] [cursor=pointer]:
+              - generic "More filters" [ref=f3e114]: More
+        - button "Tools" [ref=f3e121] [cursor=pointer]
+    - heading "Search Results" [level=1] [ref=f3e128]
+    - main [ref=f3e134]:
+      - generic [ref=f3e138]:
+        - generic [ref=f3e142]:
+          - generic [ref=f3e144]:
+            - heading "Top stories" [level=2] [ref=f3e146]
+            - link "Sign in to customise" [ref=f3e150] [cursor=pointer]:
+              - /url: https://accounts.google.com/ServiceLogin?ec=oo-seaport-srp-sp-11135&continue=https://www.google.com/search?q%3DLatest%2BIndia%2Bnews%26sca_esv%3Da41d93578e177fba%26sxsrf%3DAKL5yDiMOefTtmlYsuRSs2Ome-XYbGkBeg:1793797151332%26ptid%3D11135%26ptt%3D8%26fpts%3D1793797151700
+          - generic [ref=f3e158]:
+            - link "India Today About this result US uses ballot papers, not EVMs. How does it count millions of votes so fast? 5 hours ago" [ref=f3e161] [cursor=pointer]:
+              - /url: /goto?url=CAES1QEB6zswFSRyBtNHXQt7sa92pSVzR93CCpfWZL8jntUuZ2sMstKU9JJ4cCD057RAHYz67OKZwCj6wP9LMRgLyKMCpu62VqAjOFgRigB762MgUSsu-rcLKmSh8matHmdI1vyWnURn5_IDaHZcRVsE7jit6cgl9_wkmBdyp30d2IsT9KJoisXuzucH95S0suFSHKHMg0O88ECGbTBh-erc-agp4cMoeuzGVmVb7EclHcRlvTL_3zGhWzRbYCEvOjoNMKt0GbXp-K4AG-pw58xHHeofN99lQuc
+              - generic [ref=f3e166]:
+                - generic [ref=f3e168]:
+                  - generic [ref=f3e169]: India Today
+                  - button "About this result" [ref=f3e176]
+                - heading "US uses ballot papers, not EVMs. How does it count millions of votes so fast?" [level=3] [ref=f3e179]
+                - generic [ref=f3e180]: 5 hours ago
+            - generic [ref=f3e182]:
+              - link "Hindustan Times About this result After Trump’s midterm setback, eyes on Washington over India-US ties | India News 3 hours ago" [ref=f3e185] [cursor=pointer]:
+                - /url: /goto?url=CAESvwEB6zswFTEGuWsF5TSjAJspbevxUxc08QJDXUCn0tXy8Hf2CfTVZbj-mU2UbjcKIYIrN_d_XNUxPaXHg9cxR_cioQEauJCXds__I-OsYt6Agb2yf--5m2iwLOvY7CA7NCPQoYqu5czEnvyIJpAVXFihTv_XXGwuHFd_yLhOkgXH08jnR5y-27Ii_ApVHWFIc4G8M1V4C7Y45JBC6AkxmN8608cWeumaPSmgpCidKcrByTxF-llHqNsjNQhPXKfaUQ
+                - generic [ref=f3e190]:
+                  - generic [ref=f3e192]:
+                    - generic [ref=f3e193]: Hindustan Times
+                    - button "About this result" [ref=f3e200]
+                  - heading "After Trump’s midterm setback, eyes on Washington over India-US ties | India News" [level=3] [ref=f3e203]
+                  - generic: 3 hours ago
+              - link "NDTV About this result Democrats Take Control Of US Congress. What It Means For India 7 hours ago" [ref=f3e208] [cursor=pointer]:
+                - /url: /goto?url=CAESogEB6zswFT6x07H-0DXKNj9K7F0ap7tyjhUXq5x-UEJ-SPbMuOez8TybYbVCX6MP-PgYg_SE77dRU8rNo34FXglesOgOsUVYHZ8niYkF990ZSsicv-L8iZWTgHXgf-J1c9ZC7kPjSQuvP0f8l25zRhXFJDrjWAEwH_RqnJ0WdkHrfezaJn_7gqyh3DuOeOACxbDaaX2UUyWSQE8wAA3RFuh18J4
+                - generic [ref=f3e213]:
+                  - generic [ref=f3e215]:
+                    - generic [ref=f3e216]: NDTV
+                    - button "About this result" [ref=f3e223]
+                  - heading "Democrats Take Control Of US Congress. What It Means For India" [level=3] [ref=f3e226]
+                  - generic: 7 hours ago
+          - generic [ref=f3e228]:
+            - heading "News about ECI • Form 6" [level=2] [ref=f3e232]
+            - generic [ref=f3e236]:
+              - link "The Times of India About this result SC issues notice to Centre, poll body on blanket immunity to CEC 1 hour ago" [ref=f3e239] [cursor=pointer]:
+                - /url: /goto?url=CAESwAEB6zswFRPGbS50VO6T3MoT_5MoyTdaZKN3xgt6NrDoUFGw7Wp9SA5LmngpXk88loDikpUpqE6GZzqDhTbhDpMdmWJat6V4kPSMkgJOeZsgovwo-RRrCDfE77Oxx7-6uIWoCHpdN6W1QZK1oBpGfxaMPZlP9YbMiyw9nZRuijIgwciRej8kYC0BIq2rHxu1TTtbXRfwRB_hRA51L_nOiMMsVC8-cQerYcKliaSD0H18qxaIy6_Ie-6rad-TNW2iUCw
+                - generic [ref=f3e244]:
+                  - generic [ref=f3e246]:
+                    - generic [ref=f3e247]: The Times of India
+                    - button "About this result" [ref=f3e254]
+                  - heading "SC issues notice to Centre, poll body on blanket immunity to CEC" [level=4] [ref=f3e257]
+                  - generic: 1 hour ago
+              - link "The Indian Express About this result Election Commission completes Form 6 U-turn, drops SIR para a Commissioner called ‘illegal’ 13 hours ago" [ref=f3e262] [cursor=pointer]:
+                - /url: /goto?url=CAESnQEB6zswFWFOE2WMBqWH5soEQvs-p-dbLg9GgVZu7TvD3DViwQhqeUk6VBq9r8sxDfdBpueXUVyep6s99qXM-6hlf962mkvqOP51XCKm9piMYEnU-dU5qahfHMGiFe2wxV_UHgwQFYXtYlLU9nVLj8AGixpT-kHDy9Gl6zb6_bPkla4BT1lrY_tzva-2ri8XIp5-i-DX7R5RTzo4UjIi
+                - generic [ref=f3e267]:
+                  - generic [ref=f3e269]:
+                    - generic [ref=f3e270]: The Indian Express
+                    - button "About this result" [ref=f3e277]
+                  - heading "Election Commission completes Form 6 U-turn, drops SIR para a Commissioner called ‘illegal’" [level=4] [ref=f3e280]
+                  - generic: 13 hours ago
+          - link "More news" [ref=f3e283] [cursor=pointer]:
+            - /url: /search?sca_esv=a41d93578e177fba&sxsrf=AKL5yDiMOefTtmlYsuRSs2Ome-XYbGkBeg:1793797151332&q=Latest+India+news&tbm=nws&source=univ&tbo=u&sa=X&ved=2ahUKEwiv8oOQr-6XAxULg-EIHa0DLhsQt8YBKAJ6BAgfEAU
+            - separator [aria-hidden] [ref=f3e284]
+        - generic [ref=f3e293]:
+          - heading "Web results" [level=2] [ref=f3e294]
+          - generic [ref=f3e295]:
+            - generic [ref=f3e298]:
+              - 'link "India Today: Latest News, Breaking News Today ... India Today https://www.indiatoday.in" [ref=f3e300] [cursor=pointer]':
+                - /url: /goto?url=CAESVgHrOzAVqPmjDav_dO9MFiar3c4ytGrbDSB9S0wWEIu6UCOxx43rOhi8y42DLKl_4TgWl3h0At5v1zzoL0lOLFsaNmufZHUtHJqTlx3rsZFUE0j35G-s
+                - 'heading "India Today: Latest News, Breaking News Today ..." [level=3] [ref=f3e301]'
+                - generic [ref=f3e307]:
+                  - generic [ref=f3e308]: India Today
+                  - generic [ref=f3e310]: https://www.indiatoday.in
+              - button "About this result" [ref=f3e316] [cursor=pointer]
+            - generic [ref=f3e322]:
+              - generic [ref=f3e323]:
+                - generic [ref=f3e324]: 2 hours ago
+                - text: —
+              - generic [ref=f3e325]:
+                - text: LATEST STORIES ·
+                - emphasis [ref=f3e326]: "India's NavIC is back: NVS-03 reaches its destination, desi GPS now operational"
+                - text: · Why doctors need to focus on health consultations, not just ...
+              - link "Read more" [ref=f3e327] [cursor=pointer]:
+                - /url: /goto?url=CAESrwIB6zswFaqwciBOs9Vei3sfrhWXBqTcUmNZphChtzIupzpPhVpnZbucMfakBODcAequnhyHdhJKr-aXOkr44ebN2lhgyWqmFRDME4xc8Qbu6WNC7IH_NnKPNPSLYgXpP6MnNrgARZm9uOe2VX-8w7RX5Yv4t3-8nEs9jfpsxY3qfsYKOS3SDybCuT7QUf1OLaV0f7RiL51U7_Qg6PkLDwtCzvlKM0L5gvjVuURoOzbWlHjFc27IUTTQv9dMvGAAD8p_uSMCCdaVPPn1ux7PJ6NWG9y3KW6yRnDVnKGhEpMD37wUyijXeIPN7_0WUUB36pHaV19vnsTVSXBVAsiRDSB_AOXJuIcZKo67Q4vW0K74IK3CAgt_gyMImslyEev0B2xNbHe5VsQg1J2Idk-7s14
+        - generic [ref=f3e331]:
+          - generic [ref=f3e334]:
+            - link "Google News Google https://news.google.com › ..." [ref=f3e336] [cursor=pointer]:
+              - /url: https://news.google.com/home?hl=en-IN&gl=IN&ceid=IN%3Aen
+              - heading "Google News" [level=3] [ref=f3e337]
+              - generic [ref=f3e343]:
+                - generic [ref=f3e344]: Google
+                - generic [ref=f3e346]: https://news.google.com › ...
+            - button "About this result" [ref=f3e352] [cursor=pointer]
+          - generic [ref=f3e358]:
+            - generic [ref=f3e359]:
+              - generic [ref=f3e360]: 3 hours ago
+              - text: —
+            - generic [ref=f3e361]:
+              - emphasis [ref=f3e362]: Democrats Take Control Of US Congress
+              - text: . · New Japanese SUV Coming To India Next Month · CDS announces 2-year service extension for Agniveer posts | India News.
+            - link "Read more" [ref=f3e363] [cursor=pointer]:
+              - /url: https://news.google.com/home?hl=en-IN&gl=IN&ceid=IN:en#:~:text=Democrats%20Take%20Control%20Of%20US,What%20It%20Means%20For%20India&text=New%20Japanese%20SUV%20Coming%20To,India%20Next%20Month&text=CDS%20announces%202%2Dyear%20service%20extension,Agniveer%20posts%20%7C%20India%20News
+        - generic [ref=f3e368]:
+          - heading "People also ask" [level=2] [ref=f3e370]
+          - generic [ref=f3e371]:
+            - button "What is the biggest news of India today?" [ref=f3e377] [cursor=pointer]
+            - button "What are the latest breaking news headlines in the world?" [ref=f3e391] [cursor=pointer]
+            - button "What is the issue in India now?" [ref=f3e405] [cursor=pointer]
+            - button "What is the most trending news of today?" [ref=f3e419] [cursor=pointer]
+        - generic [ref=f3e429]:
+          - heading "Web results" [level=2] [ref=f3e430]
+          - generic [ref=f3e431]:
+            - generic [ref=f3e434]:
+              - 'link "NDTV.com: Get Latest News, India News, Breaking News ... NDTV https://www.ndtv.com" [ref=f3e436] [cursor=pointer]':
+                - /url: /goto?url=CAESUQHrOzAVtV3crUw2Q_Cey_ZX6zgfSKDzNE_2gUQXRP7iqaTvqONal86W0je6PsPO0hAkPY3784a6aCFLLe7yIbi-EyVr_x2VKtwHzsqo5FRMeA
+                - 'heading "NDTV.com: Get Latest News, India News, Breaking News ..." [level=3] [ref=f3e437]'
+                - generic [ref=f3e443]:
+                  - generic [ref=f3e444]: NDTV
+                  - generic [ref=f3e446]: https://www.ndtv.com
+              - button "About this result" [ref=f3e452] [cursor=pointer]
+            - generic [ref=f3e458]:
+              - generic [ref=f3e459]:
+                - generic [ref=f3e460]: 3 hours ago
+                - text: —
+              - generic [ref=f3e461]:
+                - emphasis [ref=f3e462]: NDTV.com provides latest news from India
+                - text: and around the world. Get breaking news alerts from India and follow today's live news updates in field of politics ...
+        - generic [ref=f3e466]:
+          - generic [ref=f3e469]:
+            - 'link "India Latest News: Top National Headlines Today & ... The Hindu https://www.thehindu.com › News" [ref=f3e471] [cursor=pointer]':
+              - /url: /goto?url=CAESYwHrOzAV67gk0k1h0jkg3q1VIvPAp47YXKC-YiqvUNrqsoQK5Plfyv_5ATmfA2xR_dTYxBLFWR6LS6L3PkO0nLekge8oz4wsa9vhx5U89gHTuIGnKR0xt7of6B-6meV7px-2ug
+              - 'heading "India Latest News: Top National Headlines Today & ..." [level=3] [ref=f3e472]'
+              - generic [ref=f3e478]:
+                - generic [ref=f3e479]: The Hindu
+                - generic [ref=f3e481]: https://www.thehindu.com › News
+            - button "About this result" [ref=f3e487] [cursor=pointer]
+          - generic [ref=f3e493]:
+            - generic [ref=f3e494]:
+              - generic [ref=f3e495]: 1 hour ago
+              - text: —
+            - generic [ref=f3e496]:
+              - text: India
+              - emphasis [ref=f3e497]: India set to simplify visa forms
+              - text: . Delhi Police in Supreme Court ED raids 11 locations in Keralam, issues swell surge alert for east and west coasts
+        - generic [ref=f3e501]:
+          - generic [ref=f3e504]:
+            - 'link "Deccan Herald | Latest News Today: Breaking News and Top ... Deccan Herald https://www.deccanherald.com" [ref=f3e506] [cursor=pointer]':
+              - /url: /goto?url=CAESWQHrOzAV9LW8YwiZKo8oNtONFi934Hp1rms0P0MyJrg9DKdQLVNd647H1h1Oiu9XXVWVySQZ6ZltCkuOeBROqcw7cTIvvTPFKkQuhaO-ax0Qr7P188ovkr9P
+              - 'heading "Deccan Herald | Latest News Today: Breaking News and Top ..." [level=3] [ref=f3e507]'
+              - generic [ref=f3e513]:
+                - generic [ref=f3e514]: Deccan Herald
+                - generic [ref=f3e516]: https://www.deccanherald.com
+            - button "About this result" [ref=f3e522] [cursor=pointer]
+          - generic [ref=f3e528]:
+            - generic [ref=f3e529]:
+              - text: India ·
+              - emphasis [ref=f3e530]: Attack on vessel near Strait of Hormuz
+              - text: ": Deceased sailor hailed from Gujarat, kin plan burial in Oman · Mahadev betting app: CBI gets 8-day custody of ..."
+            - link "Read more" [ref=f3e531] [cursor=pointer]:
+              - /url: /goto?url=CAESjQIB6zswFYlFPvzv6dkz6cE84EdAEKHm4GJKl4QNd7DRx3DSAsGqFx_0qVvO40A1P4Td2o951sPxPILybFeszTAOrbv6stIDC8X3PCjtFjSttEJ8sdgDw8V2b-uMuWFv6gDx78TFStwCqzJ8HRpsWtEn7ZVgK-LmF6M8VkhpId_9bU4MXFARA5g9MtBNUu6Usomhecx3Lda_Uy8NCQ23cZH1Kco1Qhfj4xlwBws7gjmwXGuMP56yzUJbMgazqUixe118m4vq4mTbFver-WahYYTrZWKta-JymJaRenhu1fPfHS_x4XKMDV3ZsS6f0GKeGQnrOsQzy-6iWJSBB5HVu46rzdjJziuHj5P2Cdqtlg
+        - generic [ref=f3e535]:
+          - generic [ref=f3e538]:
+            - link "India Today YouTube · India Today 1.1Cr+ followers" [ref=f3e540] [cursor=pointer]:
+              - /url: /goto?url=CAESdAHrOzAVbeVz8jg9hgkuHln6JZ90fHsRxGrlLYoQKG-2-742-y2lE291Ca9ddl-RX4Bg72l0sVcTjje2-afPSoU--DdYAMCC-pl18k38nnqFw4ZiJ4IlxY6MFu8QduD0W2ci4-6PHAiWLlKPbVXQ77qfxj1e
+              - heading "India Today" [level=3] [ref=f3e541]
+              - generic [ref=f3e547]:
+                - generic [ref=f3e548]: YouTube · India Today
+                - generic [ref=f3e550]: 1.1Cr+ followers
+            - button "About this result" [ref=f3e556] [cursor=pointer]
+          - generic [ref=f3e563]:
+            - emphasis [ref=f3e564]: India Today YouTube channel
+            - text: offers latest news videos on Politics, Business, Cricket, Bollywood, Lifestyle, Auto, Technology, Travel, Entertainment and a lot ...
+        - generic [ref=f3e568]:
+          - generic [ref=f3e570]:
+            - heading "What people are saying" [level=2] [ref=f3e571]
+            - generic [ref=f3e574]: Trending posts and discussions
+          - list [ref=f3e587]:
+            - generic [ref=f3e588]:
+              - listitem [ref=f3e589]:
+                - generic [ref=f3e592]:
+                  - link "1:04 Within just 10–12 years, nearly 50 crore people in India have moved out of poverty, according to the latest World Bank report. Generations of people in this country have grown up hearing promises and claims about eradicating poverty. Earlier, the fight against 23 hours ago gkishanreddy Facebook" [ref=f3e593] [cursor=pointer]:
+                    - /url: /goto?url=CAESywEB6zswFXyyw3dAn-Jhd_OwxL2MA9aCgqGa9hBcLZMVpMNM-MuhC-dSzqsl3yrO39qRIaEHx4Ysybd_22uocHbXk7rTEpBfRo1t0ugU2ysssTpQtenLvC3AXctOtqxdMqF1pWd_Fp1k3qqsRtgN4ZGWjS6wsmKI4CsQMQDVrUIGXC3xrTySIVos1vY9sSjFl5fAVhh6osxq9IjbnjTHIQ4XiTdIP0MHbMi6TBVgwoUU7flDRfVydxlXt-nDGIsXxe4IOXW48X0dCEQA6A
+                    - generic [ref=f3e594]: 1:04
+                    - generic [ref=f3e603]:
+                      - heading "Within just 10–12 years, nearly 50 crore people in India have moved out of poverty, according to the latest World Bank report. Generations of people in this country have grown up hearing promises and claims about eradicating poverty. Earlier, the fight against" [level=3] [ref=f3e605]
+                      - generic [ref=f3e606]: 23 hours ago
+                      - generic [ref=f3e616]:
+                        - generic [ref=f3e617]: gkishanreddy
+                        - generic [ref=f3e618]: Facebook
+                  - button "About this result" [ref=f3e624] [cursor=pointer]
+              - listitem [ref=f3e629]:
+                - generic [ref=f3e632]:
+                  - link "2:20 ABC Asia. . India's Modi government is facing criticism after journalists were detained while covering protests in New Delhi. Some fear it's a new tactic to control what Indian citizens see and hear, as a second wave of protests this year takes over the capital. 450+ reactions · 5 days ago ABCAsia.au Facebook" [ref=f3e633] [cursor=pointer]:
+                    - /url: /goto?url=CAESygEB6zswFfyZfrk12QPXXto9tz-tuH3bGHJLX0Hh2ahLRVmxxYXYkh6K2ymAJHTpgGUpwJE1jYbUIYlxI7waqenpJZZiAaEmhHoGQ7IxSl6icyPQPoUKWpYPO45dG9CiuysgBUt3IfIvR5l23LNy8n5t7xVMWnqhJeUdI2O1m6fNAVmrHmPTSnI7HKkWpifjaCWQNMEklVgCe1iGcCwLen9NE9bG_N3XLvTg3phKO4-uZDYQ_JA0ApvT0RSTcQRwxQT0yidLxIgx50lv
+                    - generic [ref=f3e634]: 2:20
+                    - generic [ref=f3e643]:
+                      - heading "ABC Asia. . India's Modi government is facing criticism after journalists were detained while covering protests in New Delhi. Some fear it's a new tactic to control what Indian citizens see and hear, as a second wave of protests this year takes over the capital." [level=3] [ref=f3e645]
+                      - generic [ref=f3e646]: 450+ reactions · 5 days ago
+                      - generic [ref=f3e656]:
+                        - generic [ref=f3e657]: ABCAsia.au
+                        - generic [ref=f3e658]: Facebook
+                  - button "About this result" [ref=f3e664] [cursor=pointer]
+              - listitem [ref=f3e669]:
+                - generic [ref=f3e672]:
+                  - 'link "2:25 India Today. . The S.I.R showdown | Will this matter be settled on the streets or in the courts? Congress Spokesperson, Salman Soz (@Salmansoz) responds to this and more. Listen in. #SIR #Delhi #Protest #BJP #Opposition #NewsToday | Rajdeep Sardesai 4 days ago IndiaToday Facebook" [ref=f3e673] [cursor=pointer]':
+                    - /url: /goto?url=CAESygEB6zswFf4ASXHm-z4AogudzX33QCD-UndUa4vtLKieU2EYi9lW-6OgbCjAIAUfGavhNoBQqkwtGxAWPxAnlA4pPidolkgjW8VnJbUIbj_SPxuPDoAdDlY_9tLwMVLwGg_Rif34MXBt_uFo8T012h1fI91rnOeayjOol8QBKUwdTJF8SwvU6j1EjyJ_T69u71mxQk9okFKZZd2sGADYxGX6d6HZ9oRGRYtPnbBf6YeAGrkMiJLZteccsUHDGenMsdvBMEINh_UAAyYS
+                    - generic [ref=f3e674]: 2:25
+                    - generic [ref=f3e683]:
+                      - 'heading "India Today. . The S.I.R showdown | Will this matter be settled on the streets or in the courts? Congress Spokesperson, Salman Soz (@Salmansoz) responds to this and more. Listen in. #SIR #Delhi #Protest #BJP #Opposition #NewsToday | Rajdeep Sardesai" [level=3] [ref=f3e685]'
+                      - generic [ref=f3e686]: 4 days ago
+                      - generic [ref=f3e696]:
+                        - generic [ref=f3e697]: IndiaToday
+                        - generic [ref=f3e698]: Facebook
+                  - button "About this result" [ref=f3e704] [cursor=pointer]
+          - button "Navy rescues hijacked Iranian crew . The Indian Navy pulls off a successful anti-piracy operation, freeing 20 Iranian crew members from Somali pirates." [ref=f3e713] [cursor=pointer]:
+            - generic [ref=f3e714]:
+              - generic [ref=f3e715]: Navy rescues hijacked Iranian crew
+              - generic: .
+              - generic [ref=f3e716]: The Indian Navy pulls off a successful anti-piracy operation, freeing 20 Iranian crew members from Somali pirates.
+          - button "India rejects begging for machinery . Commerce Minister Piyush Goyal declares India will build its own tunnel boring machines if China refuses supply." [ref=f3e727] [cursor=pointer]:
+            - generic [ref=f3e728]:
+              - generic [ref=f3e729]: India rejects begging for machinery
+              - generic: .
+              - generic [ref=f3e730]: Commerce Minister Piyush Goyal declares India will build its own tunnel boring machines if China refuses supply.
+          - button "UPI surpasses Visa transaction volumes . India's UPI achieves global leadership by overtaking Visa's daily transaction volume, recording 822 million transactions per day." [ref=f3e741] [cursor=pointer]:
+            - generic [ref=f3e742]:
+              - generic [ref=f3e743]: UPI surpasses Visa transaction volumes
+              - generic: .
+              - generic [ref=f3e744]: India's UPI achieves global leadership by overtaking Visa's daily transaction volume, recording 822 million transactions per day.
+          - button "Show 3 more" [ref=f3e752] [cursor=pointer]:
+            - separator [aria-hidden] [ref=f3e753]
+        - generic [ref=f3e761]:
+          - heading "Web results" [level=2] [ref=f3e762]
+          - generic [ref=f3e763]:
+            - generic [ref=f3e766]:
+              - 'link "The Indian Express: Latest News Today, Breaking News, India ... The Indian Express https://indianexpress.com" [ref=f3e768] [cursor=pointer]':
+                - /url: /goto?url=CAESVgHrOzAVjPT6Afga3reSDni7wc2w2qdpk0E8YgSIGRu4pOCEpABR3pZGBxeP-nachW6bIy2ukGv_EO8WZdt8qJQTNuvFVE37TsMvBvmM4rpTQZ63-zl-
+                - 'heading "The Indian Express: Latest News Today, Breaking News, India ..." [level=3] [ref=f3e769]'
+                - generic [ref=f3e775]:
+                  - generic [ref=f3e776]: The Indian Express
+                  - generic [ref=f3e778]: https://indianexpress.com
+              - button "About this result" [ref=f3e784] [cursor=pointer]
+            - generic [ref=f3e790]:
+              - generic [ref=f3e791]:
+                - generic [ref=f3e792]: 3 hours ago
+                - text: —
+              - generic [ref=f3e793]:
+                - emphasis [ref=f3e794]: "The Maharashtra Crisis: 9 Contractor Deaths, Rs 90,000 Crore Pending"
+                - text: ". INDIA Bloc's Ramlila Rally: Can Rahul Gandhi Turn Vote Chori Protests Into a Mass Movement ..."
+              - link "Read more" [ref=f3e795] [cursor=pointer]:
+                - /url: /goto?url=CAESuQEB6zswFZQuJcXyTUXRR2YGEwK9ibjIyzmWLD7SPZZ6AONLpkQ8Ci79jJOsCZfHBnJB1Ekx18Y8qS36WqLhkElhWwov-PRNHd-RwuBOASolQ4o1DIm6H646hkcrBnHjmqCpHpTGRlQL2RQsPbkMRrPvEOL8CVffMTW-6nJSOL3nwa-h0_2CPpH_3v3xJDTAhJVCxOlpea4GPa0SpvSLaMjGYRxWKJZ8sVQWSKRyIA7ueKH2RkHuCaBlyw
+        - generic [ref=f3e799]:
+          - generic [ref=f3e802]:
+            - 'link "The Times of India: TOI - Breaking News, Latest News, India ... The Times of India https://timesofindia.indiatimes.com" [ref=f3e804] [cursor=pointer]':
+              - /url: /goto?url=CAESYAHrOzAVcZ6A_NtcYIwRe_8FRxzDg50y_W4K5eJUIgC8zqwNrhpv1e0thBLrTMVIJJ4NTPQVOtRxKMAjIlo8NlsVxw-wqGCWUNWr1F8Za671ikNZWTHyi_P7qXZ1JeIOmg
+              - 'heading "The Times of India: TOI - Breaking News, Latest News, India ..." [level=3] [ref=f3e805]'
+              - generic [ref=f3e811]:
+                - generic [ref=f3e812]: The Times of India
+                - generic [ref=f3e814]: https://timesofindia.indiatimes.com
+            - button "About this result" [ref=f3e820] [cursor=pointer]
+          - generic [ref=f3e826]:
+            - generic [ref=f3e827]:
+              - generic [ref=f3e828]: 2 hours ago
+              - text: —
+            - generic [ref=f3e829]:
+              - text: "Breaking News in India:"
+              - emphasis [ref=f3e830]: Read Latest News on Sports, Business, Entertainment, Blogs and Opinions
+              - text: from leading columnists.
+      - navigation [ref=f3e833]:
+        - heading "Page navigation" [level=1] [ref=f3e834]
+        - text: "1"
+        - link "Page 2" [ref=f3e837] [cursor=pointer]:
+          - /url: /search?q=Latest+India+news&sca_esv=a41d93578e177fba&sxsrf=AKL5yDiMOefTtmlYsuRSs2Ome-XYbGkBeg:1793797151332&ei=Hyzrau_mE4uGhvcPrYe42QE&start=10&sa=N&sstk=AS6-VmLbNCXlLN_OyWEXJN0Cc9MlPDB7mhPjuk7b5TfFcNF80pcZ-jAuyW8lcvzgtw8P5le7dwnrv8Cnz3kUcmFQ9zW62q1Do3QlKw&ved=2ahUKEwiv8oOQr-6XAxULg-EIHa0DLhsQ8tMDegQIURAE
+          - text: "2"
+        - link "Page 3" [ref=f3e839] [cursor=pointer]:
+          - /url: /search?q=Latest+India+news&sca_esv=a41d93578e177fba&sxsrf=AKL5yDiMOefTtmlYsuRSs2Ome-XYbGkBeg:1793797151332&ei=Hyzrau_mE4uGhvcPrYe42QE&start=20&sa=N&sstk=AS6-VmLbNCXlLN_OyWEXJN0Cc9MlPDB7mhPjuk7b5TfFcNF80pcZ-jAuyW8lcvzgtw8P5le7dwnrv8Cnz3kUcmFQ9zW62q1Do3QlKw&ved=2ahUKEwiv8oOQr-6XAxULg-EIHa0DLhsQ8tMDegQIURAG
+          - text: "3"
+        - link "Page 4" [ref=f3e841] [cursor=pointer]:
+          - /url: /search?q=Latest+India+news&sca_esv=a41d93578e177fba&sxsrf=AKL5yDiMOefTtmlYsuRSs2Ome-XYbGkBeg:1793797151332&ei=Hyzrau_mE4uGhvcPrYe42QE&start=30&sa=N&sstk=AS6-VmLbNCXlLN_OyWEXJN0Cc9MlPDB7mhPjuk7b5TfFcNF80pcZ-jAuyW8lcvzgtw8P5le7dwnrv8Cnz3kUcmFQ9zW62q1Do3QlKw&ved=2ahUKEwiv8oOQr-6XAxULg-EIHa0DLhsQ8tMDegQIURAI
+          - text: "4"
+        - link "Page 5" [ref=f3e843] [cursor=pointer]:
+          - /url: /search?q=Latest+India+news&sca_esv=a41d93578e177fba&sxsrf=AKL5yDiMOefTtmlYsuRSs2Ome-XYbGkBeg:1793797151332&ei=Hyzrau_mE4uGhvcPrYe42QE&start=40&sa=N&sstk=AS6-VmLbNCXlLN_OyWEXJN0Cc9MlPDB7mhPjuk7b5TfFcNF80pcZ-jAuyW8lcvzgtw8P5le7dwnrv8Cnz3kUcmFQ9zW62q1Do3QlKw&ved=2ahUKEwiv8oOQr-6XAxULg-EIHa0DLhsQ8tMDegQIURAK
+          - text: "5"
+        - link "Page 6" [ref=f3e845] [cursor=pointer]:
+          - /url: /search?q=Latest+India+news&sca_esv=a41d93578e177fba&sxsrf=AKL5yDiMOefTtmlYsuRSs2Ome-XYbGkBeg:1793797151332&ei=Hyzrau_mE4uGhvcPrYe42QE&start=50&sa=N&sstk=AS6-VmLbNCXlLN_OyWEXJN0Cc9MlPDB7mhPjuk7b5TfFcNF80pcZ-jAuyW8lcvzgtw8P5le7dwnrv8Cnz3kUcmFQ9zW62q1Do3QlKw&ved=2ahUKEwiv8oOQr-6XAxULg-EIHa0DLhsQ8tMDegQIURAM
+          - text: "6"
+        - link "Page 7" [ref=f3e847] [cursor=pointer]:
+          - /url: /search?q=Latest+India+news&sca_esv=a41d93578e177fba&sxsrf=AKL5yDiMOefTtmlYsuRSs2Ome-XYbGkBeg:1793797151332&ei=Hyzrau_mE4uGhvcPrYe42QE&start=60&sa=N&sstk=AS6-VmLbNCXlLN_OyWEXJN0Cc9MlPDB7mhPjuk7b5TfFcNF80pcZ-jAuyW8lcvzgtw8P5le7dwnrv8Cnz3kUcmFQ9zW62q1Do3QlKw&ved=2ahUKEwiv8oOQr-6XAxULg-EIHa0DLhsQ8tMDegQIURAO
+          - text: "7"
+        - link "Page 8" [ref=f3e849] [cursor=pointer]:
+          - /url: /search?q=Latest+India+news&sca_esv=a41d93578e177fba&sxsrf=AKL5yDiMOefTtmlYsuRSs2Ome-XYbGkBeg:1793797151332&ei=Hyzrau_mE4uGhvcPrYe42QE&start=70&sa=N&sstk=AS6-VmLbNCXlLN_OyWEXJN0Cc9MlPDB7mhPjuk7b5TfFcNF80pcZ-jAuyW8lcvzgtw8P5le7dwnrv8Cnz3kUcmFQ9zW62q1Do3QlKw&ved=2ahUKEwiv8oOQr-6XAxULg-EIHa0DLhsQ8tMDegQIURAQ
+          - text: "8"
+        - link "Page 9" [ref=f3e851] [cursor=pointer]:
+          - /url: /search?q=Latest+India+news&sca_esv=a41d93578e177fba&sxsrf=AKL5yDiMOefTtmlYsuRSs2Ome-XYbGkBeg:1793797151332&ei=Hyzrau_mE4uGhvcPrYe42QE&start=80&sa=N&sstk=AS6-VmLbNCXlLN_OyWEXJN0Cc9MlPDB7mhPjuk7b5TfFcNF80pcZ-jAuyW8lcvzgtw8P5le7dwnrv8Cnz3kUcmFQ9zW62q1Do3QlKw&ved=2ahUKEwiv8oOQr-6XAxULg-EIHa0DLhsQ8tMDegQIURAS
+          - text: "9"
+        - link "Page 10" [ref=f3e853] [cursor=pointer]:
+          - /url: /search?q=Latest+India+news&sca_esv=a41d93578e177fba&sxsrf=AKL5yDiMOefTtmlYsuRSs2Ome-XYbGkBeg:1793797151332&ei=Hyzrau_mE4uGhvcPrYe42QE&start=90&sa=N&sstk=AS6-VmLbNCXlLN_OyWEXJN0Cc9MlPDB7mhPjuk7b5TfFcNF80pcZ-jAuyW8lcvzgtw8P5le7dwnrv8Cnz3kUcmFQ9zW62q1Do3QlKw&ved=2ahUKEwiv8oOQr-6XAxULg-EIHa0DLhsQ8tMDegQIURAU
+          - text: "10"
+        - heading [level=2] [ref=f3e855]:
+          - link "Next" [ref=f3e856] [cursor=pointer]:
+            - /url: /search?q=Latest+India+news&sca_esv=a41d93578e177fba&sxsrf=AKL5yDiMOefTtmlYsuRSs2Ome-XYbGkBeg:1793797151332&ei=Hyzrau_mE4uGhvcPrYe42QE&start=10&sa=N&sstk=AS6-VmLbNCXlLN_OyWEXJN0Cc9MlPDB7mhPjuk7b5TfFcNF80pcZ-jAuyW8lcvzgtw8P5le7dwnrv8Cnz3kUcmFQ9zW62q1Do3QlKw&ved=2ahUKEwiv8oOQr-6XAxULg-EIHa0DLhsQ8NMDegQIURAW
+      - navigation
+    - contentinfo [ref=f3e859]:
+      - heading "Footer links" [level=1] [ref=f3e860]
+      - generic [ref=f3e864]:
+        - generic [ref=f3e866]:
+          - text: India
+          - generic [ref=f3e868]:
+            - button "Bengaluru, Karnataka - From your IP address" [ref=f3e870] [cursor=pointer]:
+              - generic [ref=f3e871]: Bengaluru, Karnataka
+              - generic [ref=f3e873]:
+                - text: "-"
+                - generic [ref=f3e874]: From your IP address
+            - text: "-"
+            - button "Update location" [ref=f3e876] [cursor=pointer]
+        - generic [ref=f3e879]:
+          - link "Help" [ref=f3e880] [cursor=pointer]:
+            - /url: https://support.google.com/websearch/?p=ws_results_help&hl=en-IN&fg=1
+          - button "Send feedback" [ref=f3e882] [cursor=pointer]
+          - link "Privacy" [ref=f3e884] [cursor=pointer]:
+            - /url: https://policies.google.com/privacy?hl=en-IN&fg=1
+          - link "Terms" [ref=f3e885] [cursor=pointer]:
+            - /url: https://policies.google.com/terms?hl=en-IN&fg=1

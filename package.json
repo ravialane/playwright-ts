@@ -7,7 +7,7 @@
     "typecheck": "tsc --noEmit",
     "regression": "npx playwright test",
     "webTests": "npx playwright test --grep=@Web",
-    "apiTests": "npx playwright test --grep=@API --config playwright.config1.js --project=webkit-iphone"
+    "apiTests": "npx playwright test --grep=@API --config playwright.config1.ts --project=webkit-iphone"
   },
   "keywords": [],
   "author": "",
@@ -18,9 +18,9 @@
     "@playwright/test": "^1.65.1",
     "@types/node": "^26.6.11",
     "allure": "^3.33.0",
+    "allure-commandline": "^2.46.2",
     "allure-playwright": "^3.15.0",
-    "typescript": "^7.0.2",
-    "allure-commandline": "^2.46.2"
+    "typescript": "^7.0.2"
   },
   "dependencies": {
     "exceljs": "^4.4.0"

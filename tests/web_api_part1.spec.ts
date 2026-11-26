@@ -1,8 +1,8 @@
-const {test, expect, request} = require('playwright/test')
+import {test, expect, request} from 'playwright/test';
 const loginPayload = {userEmail: "rkshetty1@gmail.com", userPassword: "Iamking@000"};
 const placeOrderInput = {"orders":[{"country":"India","productOrderedId":"6960ea76c941646b7a8b3dd5"}]};
-const {APIUtils} = require('../utils/APIUtils.js');
-let placeOrderResponse;
+import {APIUtils, type PlaceOrderResult} from '../utils/APIUtils.js';
+let placeOrderResponse: PlaceOrderResult;
 
 test.beforeAll( async() => {
     const apiContext =  await request.newContext();
@@ -44,9 +44,9 @@ test('@Web @API web api login test', async({page}) => {
     let productMatch = false;
     for(let i=0 ; i< orderCount; i++){
         console.log(i);
-        const actualOrderId = await orderList.nth(i).locator("th").textContent();
+        const actualOrderId = (await orderList.nth(i).locator("th").textContent())?.trim();
         console.log(actualOrderId);
-        if(placeOrderResponse.orderId.includes(actualOrderId)){
+        if(actualOrderId && placeOrderResponse.orderId.includes(actualOrderId)){
             expect(await orderList.nth(i).locator('td').nth(1).textContent() === productTitle).toBeTruthy();
             productMatch = true;
             break;

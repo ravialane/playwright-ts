@@ -1,4 +1,4 @@
-const {test, expect} = require('@playwright/test');
+import {test, expect} from '@playwright/test';
 
 test.describe.configure({mode: 'parallel'})
 test('@Web My first playwright test with browser context', async ({browser})=>
@@ -121,7 +121,11 @@ test('@Web Window handles', async({browser}) => {
     console.log(text);
 
     // Extract the email address from the page text.
-    const [email] = text.match(/[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]+/);
+    const match = text?.match(/[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}/);
+    const email = match?.[0];
+    if(!email){
+        throw new Error("No valid email address found in text");
+    }
     
     // Enter the extracted email address on the original page.
     const username = page.locator('#username');

@@ -1,12 +1,11 @@
-const {test} = require('../fixtures/pomanager.fixture.js');
-const dataSet = JSON.parse(JSON.stringify(require('../data/place_order_test_data.json')));
-
+import {test} from '../fixtures/pomanager.fixture.js';
+import rawDataSet from "../data/place_order_test_data.json" with { type: "json" };
 
 test('POM example', async({loginPage, dashboardPage, cartPage, paymentPage})=> {
 
-    const productTitle = dataSet.productName;
-    const userName = dataSet.userName;
-    const password = dataSet.password;
+    const productTitle = rawDataSet.productName;
+    const userName = rawDataSet.userName;
+    const password = rawDataSet.password;
 
     // Login
     await loginPage.goToLoginPage();

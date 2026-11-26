@@ -1,4 +1,4 @@
-import { test, expect } from '@playwright/test';
+import { test, expect, type Page} from '@playwright/test'
 
 const BASE_URL      = 'https://eventhub.rahulshettyacademy.com'
 // ── Credentials ────────────────────────────────────────────────────────────────
@@ -6,7 +6,7 @@ const USER_EMAIL    = 'replacewithyourcredentials@gmail.com';// update email and
 const USER_PASSWORD = 'yourpassword'; 
 
 // ── Helpers ────────────────────────────────────────────────────────────────────
-async function login(page) {
+async function login(page: Page) {
   await page.goto(`${BASE_URL}/login`);
 
   // Located by placeholder

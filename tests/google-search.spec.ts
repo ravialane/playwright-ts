@@ -1,4 +1,4 @@
-const { test, expect } = require('@playwright/test');
+import { test, expect } from '@playwright/test';
 
 const GOOGLE_HOME_URL = 'https://www.google.com/';
 const SEARCH_QUERY = 'Latest India news';

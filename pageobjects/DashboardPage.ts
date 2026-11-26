@@ -1,13 +1,20 @@
-const {expect} = require('@playwright/test')
+import type {Page, Locator} from '@playwright/test';
+import { expect } from '@playwright/test';
 
-class DashBoardPage{
-    constructor(page){
+export class DashBoardPage{
+
+    page: Page;
+    productCard: Locator;
+    productCardTitle: Locator;
+    cartLink: Locator;
+    constructor(page: Page){
+        this.page = page;
         this.productCard = page.locator(".card-body");
         this.productCardTitle = page.locator(".card-body b");
         this.cartLink = page.locator("[routerLink*=cart1]");
     }
 
-    async searchProductAddToCart(productName){
+    async searchProductAddToCart(productName: string){
         await this.productCardTitle.last().waitFor();
 
         const productCount = await this.productCardTitle.count();
@@ -28,4 +35,4 @@ class DashBoardPage{
     }
 }
 
-module.exports = {DashBoardPage};
+export {expect};

@@ -1,8 +1,8 @@
-const {test, expect, request} = require('playwright/test')
+import {test, expect, request} from 'playwright/test';
 const loginPayload = {userEmail: "rkshetty1@gmail.com", userPassword: "Iamking@000"};
 const placeOrderInput = {"orders":[{"country":"India","productOrderedId":"6960ea76c941646b7a8b3dd5"}]};
-const {APIUtils} = require('../utils/APIUtils');
-let placeOrderResponse;
+import {APIUtils, type PlaceOrderResult} from '../utils/APIUtils.ts';
+let placeOrderResponse: PlaceOrderResult;
 
 test.beforeAll( async() => {
     const apiContext =  await request.newContext();

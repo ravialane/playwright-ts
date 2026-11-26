@@ -1,8 +1,8 @@
-const {test, expect, request} = require('playwright/test')
+import {test, expect, request} from 'playwright/test';
 const loginPayload = {userEmail: "rkshetty1@gmail.com", userPassword: "Iamking@000"};
 const placeOrderInput = {"orders":[{"country":"India","productOrderedId":"6960ea76c941646b7a8b3dd5"}]};
-const {APIUtils} = require('../utils/APIUtils');
-let placeOrderResponse;
+import {APIUtils, type PlaceOrderResult} from '../utils/APIUtils.ts';
+let placeOrderResponse: PlaceOrderResult;
 const fakePayLoadOrders = { data: [], message: "No Orders" };
 
 test.beforeAll( async() => {
@@ -22,7 +22,7 @@ test('web api login test', async({page}) => {
 
     await page.route("https://rahulshettyacademy.com/api/ecom/order/get-orders-for-customer/*",
         async route => {
-            const response = page.request.fetch(route.request());
+            const response = await page.request.fetch(route.request());
             let body = JSON.stringify(fakePayLoadOrders);
             route.fulfill({
                 response,

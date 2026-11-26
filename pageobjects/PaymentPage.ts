@@ -1,5 +1,13 @@
-class PaymentPage {
-    constructor(page) {
+import type {Page, Locator} from '@playwright/test';
+import { expect } from '@playwright/test';
+
+export class PaymentPage {
+    page: Page;
+    paymentMethod: Locator;
+    selectCountryPlaceHolder: Locator;
+    countryDropdown: Locator;
+    placeOrder: Locator;
+    constructor(page: Page) {
         this.paymentMethod = page.locator("div:has-text(' Payment Method ')");
         this.selectCountryPlaceHolder = page.getByPlaceholder("Select Country");
         this.countryDropdown = page.locator(".ta-results");
@@ -11,7 +19,7 @@ class PaymentPage {
         await this.paymentMethod.last().waitFor();
     }
 
-    async selectCountry(country) {
+    async selectCountry(country: string) {
         await this.selectCountryPlaceHolder.pressSequentially(country, { delay: 150 });
         await this.countryDropdown.waitFor();
         const countryResultCount = await this.countryDropdown.locator("button").count();
@@ -29,4 +37,4 @@ class PaymentPage {
     }
 }
 
-module.exports = { PaymentPage };
+export {expect};

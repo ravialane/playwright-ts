@@ -1,4 +1,4 @@
-const {test, expect} = require('@playwright/test')
+import {test, expect} from '@playwright/test'
 
 test('register and login', async({page})=> {
     await page.goto("https://rahulshettyacademy.com/client/");
@@ -69,7 +69,7 @@ test('Add product to cart and checkout', async({page})=> {
     await placeOrder.click();
 
     const orderConfirmationPage = page.locator(".hero-primary");
-    expect(orderConfirmationPage.textContent ===' Thankyou for the order. ').toBeTruthy;
+    await expect(orderConfirmationPage).toHaveText(' Thankyou for the order. ');
 
     const orderId = await page.locator(".ng-star-inserted .em-spacer-1 .ng-star-inserted").textContent();
     console.log(orderId);
@@ -84,9 +84,9 @@ test('Add product to cart and checkout', async({page})=> {
     let productMatch = false;
     for(let i=0 ; i< orderCount; i++){
         console.log(i);
-        const actualOrderId = await orderList.nth(i).locator("th").textContent();
+        const actualOrderId = (await orderList.nth(i).locator("th").textContent())?.trim();
         console.log(actualOrderId);
-        if(orderId.includes(actualOrderId)){
+        if(actualOrderId && orderId && orderId.includes(actualOrderId)){
             expect(await orderList.nth(i).locator('td').nth(1).textContent() === productTitle).toBeTruthy();
             productMatch = true;
             break;

@@ -1,7 +1,7 @@
-const { mergeTests } = require('@playwright/test');
-const {test: pomanager} = require('../fixtures/pomanager.fixture.js');
-const {test: testdata} = require('../fixtures/testdata.fixture.js');
-const dataSets = JSON.parse(JSON.stringify(require('../data/place_array_orders_test_data.json')));
+import { mergeTests } from '@playwright/test';
+import {test as pomanager} from '../fixtures/pomanager.fixture.js';
+import {test as testdata} from '../fixtures/testdata.fixture.js';
+import dataSets from '../data/place_array_orders_test_data.json' with {type: "json"};
 
 const test = mergeTests(pomanager, testdata);
 

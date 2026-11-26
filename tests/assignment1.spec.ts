@@ -1,5 +1,4 @@
-const {test, expect} = require('@playwright/test');
-const { TIMEOUT } = require('node:dns');
+import {test, expect, type Locator} from '@playwright/test';
 
 test('Assignment-1', async({page}) => {
 
@@ -42,7 +41,7 @@ test('Assignment-1', async({page}) => {
     await totalSeatsField.fill("5");
     await addEventButton.click();
 
-    const eventCreatedBanner = page.locator();
+    const eventCreatedBanner = page.getByText('Event created!');
     await expect(eventCreatedBanner).toBeVisible();
 
     // Step: 3
@@ -51,15 +50,26 @@ test('Assignment-1', async({page}) => {
     const eventsCount = await events.count();
     await events.first().isVisible();
 
+    let seatsAvailableText: string | null = null;
     // expect(events.locator("h3").hasText(eventTitle)).toBeVisible({timeout: 5000});
-    var seatsAvailableText;
-    for(let i=0; i<eventsCount; ++i){
-        if(expect(await events.nth(i).getByRole('link', {name: eventTitle}).isVisible())){
-            seatsAvailableText = events.nth(i).getByText('seat');
+    for (let i = 0; i < eventsCount; ++i) {
+        const isEventMatch = await events
+            .nth(i)
+            .getByRole("link", { name: eventTitle })
+            .isVisible();
+
+        if (isEventMatch) {
+            seatsAvailableText = await events.nth(i).getByText("seat").textContent();
             break;
         }
     }
+
     console.log(seatsAvailableText);
+
+    if (!seatsAvailableText) {
+        throw new Error(`Could not find seat count for event "${eventTitle}"`);
+    }
+
     const seatsAvailable = parseInt(seatsAvailableText, 10);
 
     // Step: 4
@@ -95,7 +105,8 @@ test('Assignment-1', async({page}) => {
     await expect(myBookingCards.first()).toBeVisible();
 
     for(let i=0; i<bookingCount; ++i){
-        if(myBookingCards.locator(".booking-ref").textContent === bookingRef){
+        const text = await myBookingCards.locator(".booking-ref").textContent();
+        if((text?.trim() === bookingRef)){
             expect(await myBookingCards.nth(i).isVisible()).toBeTruthy();
             expect(await myBookingCards.nth(i).locator("h3").textContent() === eventTitle).toBeTruthy();
             break;
@@ -106,8 +117,13 @@ test('Assignment-1', async({page}) => {
     await page.goto("https://eventhub.rahulshettyacademy.com/events")
     await events.first().isVisible();
     await expect(events.filter({hasText: eventTitle})).toBeVisible({timeout: 5000});
-    const actualSeatsAvailableText = await events.filter({hasText: eventTitle}).filter({hasText: "seat"}).textContent();
+    
+    let actualSeatsAvailableText: string | null = null;
+    actualSeatsAvailableText = await events.filter({hasText: eventTitle}).filter({hasText: "seat"}).textContent();
     console.log(actualSeatsAvailableText);
+    if (!actualSeatsAvailableText) {
+        throw new Error(`Could not find seat count for event "${eventTitle}"`);
+    }
     const actualSeatsAvailable = parseInt(actualSeatsAvailableText, 10);
     expect(actualSeatsAvailable).toBe(seatsAvailable - 1);
 }

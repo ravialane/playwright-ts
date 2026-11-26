@@ -1,14 +1,20 @@
-const {expect} = require('@playwright/test')
+import type {Page, Locator} from '@playwright/test';
+import {expect} from '@playwright/test';
 
-class CartPage{
-    constructor(page){
+
+export class CartPage{
+    page: Page;
+    cartSection: Locator
+    lastProductInCart: Locator
+    checkoutButton: Locator
+    constructor(page: Page){
+        this.page = page;
         this.cartSection = page.locator(".cart");
         this.lastProductInCart = page.locator("div.cart ul li").last();
         this.checkoutButton = page.locator("text=Checkout");
-        this.page = page;
     }
 
-    async checkProductInCart(productName){
+    async checkProductInCart(productName: string){
         await this.cartSection.waitFor();
         await this.lastProductInCart.waitFor();
         const bool = await this.page.locator(`h3:has-text('${productName}')`).isVisible();
@@ -18,6 +24,6 @@ class CartPage{
     async clickCheckout(){
         await this.checkoutButton.click();
     }
-
 }
-module.exports = {CartPage};
+
+export {expect};

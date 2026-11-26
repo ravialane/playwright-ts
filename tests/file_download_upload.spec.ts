@@ -1,5 +1,5 @@
-const {writeToExcel} = require('../utils/excelUtil.js');
-const {test, expect} = require('@playwright/test');
+import { writeToExcel } from '../utils/excelUtil.ts';
+import {test, expect} from '@playwright/test';
 
 test("File download upload", async({page}) => {
 

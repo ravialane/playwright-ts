@@ -20,6 +20,10 @@ on:
 
 run-name: Playwright Cucumber Tests (${{ inputs.tag}})
 
+concurrency:
+  group: github-pages
+  cancel-in-progress: false
+
 jobs:
   test:
     permissions:
@@ -55,31 +59,37 @@ jobs:
         env:
           TAG: ${{ inputs.tag }}
           PARALLEL: ${{ inputs.parallel }}
-        run: |
-            npx cucumber-js --config cucumber.mjs
+        run: npx cucumber-js --config cucumber.mjs
       
       - name: Generate Allure report
-        if: ${{ !cancelled() }}
+        if: always()
         run: npx allure generate allure-results --clean -o allure-report
 
+      - name: Verify Allure report
+        if: always()
+        run: |
+          test -f allure-report/index.html
+          ls -la allure-report
+
       - name: Upload report to GitHub Pages
-        if: ${{ !cancelled() }}
+        if: always()
         uses: actions/upload-pages-artifact@v3
         with:
+          name: github-pages
           path: allure-report
 
       - name: Deploy report to GitHub Pages
-        if: ${{ !cancelled() }}
+        if: always()
         id: deployment
         uses: actions/deploy-pages@v4
 
       - name: Add report link to summary
-        if: ${{ !cancelled() }}
+        if: always()
         run: |
           echo "## Allure Report" >> "$GITHUB_STEP_SUMMARY"
           echo "[Open Allure Report](${{ steps.deployment.outputs.page_url }}?run=${{ github.run_id }})" >> "$GITHUB_STEP_SUMMARY"
       - name: Upload downloadable Allure report
-        if: ${{ !cancelled() }}
+        if: always()
         uses: actions/upload-artifact@v6
         with:
           name: allure-report

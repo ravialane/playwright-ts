@@ -60,6 +60,12 @@ jobs:
           TAG: ${{ inputs.tag }}
           PARALLEL: ${{ inputs.parallel }}
         run: npx cucumber-js --config cucumber.mjs
+
+      - name: Check Allure results
+        if: always()
+        run: |
+          echo "Allure result files:"
+          find allure-results -type f -maxdepth 2 -print
       
       - name: Generate Allure report
         if: always()

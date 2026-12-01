@@ -1,0 +1,14 @@
+{
+  "default": {
+    "paths": [
+      "BDD/features/**/*.feature"
+    ],
+    "import": [
+      "BDD/step-definitions/**/*.ts",
+      "BDD/support/**/*.ts"
+    ],
+    "format": [
+      "progress"
+    ]
+  }
+}

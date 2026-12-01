@@ -45,6 +45,11 @@ jobs:
 
       - name: Install Playwright Browsers
         run: npx playwright install --with-deps
+      
+      - name: Clean old Allure files
+        run: |
+          rm -rf allure-results allure-report
+          mkdir -p allure-results
 
       - name: Run Playwright tests
         env:
@@ -72,7 +77,7 @@ jobs:
         if: ${{ !cancelled() }}
         run: |
           echo "## Allure Report" >> "$GITHUB_STEP_SUMMARY"
-          echo "[Open Allure Report](${{ steps.deployment.outputs.page_url }})" >> "$GITHUB_STEP_SUMMARY"
+          echo "[Open Allure Report](${{ steps.deployment.outputs.page_url }}?run=${{ github.run_id }})" >> "$GITHUB_STEP_SUMMARY"
       - name: Upload downloadable Allure report
         if: ${{ !cancelled() }}
         uses: actions/upload-artifact@v6

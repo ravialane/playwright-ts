@@ -1,16 +1,18 @@
-const tags = process.env.TAGS ?? '@Regression';
-const parallel = Number(process.env.PARALLEL ?? 2);
+const selectedTag = process.env.TAG; 
 
-export default {
+const config = {
   paths: ['BDD/features/**/*.feature'],
 
   import: [
     'BDD/step-definitions/**/*.ts',
     'BDD/support/**/*.ts'
   ],
-
-  tags,
-  parallel,
-
+  parallel: Number(process.env.PARALLEL ?? 2),
   format: ['progress']
 };
+
+if (selectedTag && selectedTag !== 'ALL') {
+    config.tags = selectedTag;
+}
+
+export default config;

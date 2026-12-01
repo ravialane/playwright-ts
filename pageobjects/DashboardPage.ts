@@ -11,7 +11,7 @@ export class DashBoardPage{
         this.page = page;
         this.productCard = page.locator(".card-body");
         this.productCardTitle = page.locator(".card-body b");
-        this.cartLink = page.locator("[routerLink*=cart1]");
+        this.cartLink = page.locator("[routerLink*=cart]");
     }
 
     async searchProductAddToCart(productName: string){

@@ -8,7 +8,15 @@ const config = {
     'BDD/support/**/*.ts'
   ],
   parallel: Number(process.env.PARALLEL ?? 2),
-  format: ['progress']
+  
+  format: [
+    'progress',
+    'allure-cucumberjs/reporter'
+  ],
+
+  formatOptions: {
+    resultsDir: 'allure-results'
+  },
 };
 
 if (selectedTag && selectedTag !== 'ALL') {

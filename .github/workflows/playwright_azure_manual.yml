@@ -1,0 +1,64 @@
+name: Playwright Manual Trigger in Azure Cloud
+
+on:
+  workflow_dispatch:
+    inputs:
+      grep_tag:
+        description: 'Select Playwright test tag to run'
+        required: true
+        type: choice
+        default: 'ALL'
+        options:
+          - ALL
+          - '@API'
+          - '@Web'
+          - '@UI'
+          - '@SMOKE'
+          - '@REGRESSION'
+
+run-name: Playwright Tests (${{ inputs.grep_tag || 'ALL' }})
+
+jobs:
+  test:
+    timeout-minutes: 60
+    runs-on: ubuntu-latest
+    env:
+      PLAYWRIGHT_SERVICE_URL: ${{ vars.PLAYWRIGHT_SERVICE_URL }}
+      AZURE_CLIENT_ID: ${{ secrets.AZURE_CLIENT_ID }}
+      AZURE_CLIENT_SECRET: ${{ secrets.AZURE_CLIENT_SECRET }}
+      AZURE_TENANT_ID: ${{ secrets.AZURE_TENANT_ID }}
+      AZURE_SUBSCRIPTION_ID: ${{ secrets.AZURE_SUBSCRIPTION_ID }}
+    steps:
+      - uses: actions/checkout@v5
+
+      - uses: actions/setup-node@v5
+        with:
+          node-version: lts/*
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Install Playwright Browsers
+        run: npx playwright install --with-deps
+
+      - name: Run Playwright tests
+        env:
+          GREP_TAG: ${{ inputs.grep_tag || 'ALL' }}
+        run: |
+          if [ "$GREP_TAG" = "ALL" ]; then
+            npx playwright test
+          else
+            npx playwright test --grep="$GREP_TAG"
+          fi
+
+      - name: Generate Allure Report
+        if: ${{ !cancelled() }}
+        run: npx allure generate allure-results --clean -o allure-report
+
+      - name: Upload Allure Report Artifact
+        if: ${{ !cancelled() }}
+        uses: actions/upload-artifact@v6
+        with:
+          name: allure-report
+          path: allure-report/
+          retention-days: 30

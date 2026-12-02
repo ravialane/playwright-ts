@@ -38,17 +38,14 @@ jobs:
       - name: Install dependencies
         run: npm ci
 
-      - name: Install Playwright Browsers
-        run: npx playwright install --with-deps
-
       - name: Run Playwright tests
         env:
           GREP_TAG: ${{ inputs.grep_tag || 'ALL' }}
         run: |
           if [ "$GREP_TAG" = "ALL" ]; then
-            npx playwright test
+            npx playwright test --config=playwright.service.config.ts --workers=5
           else
-            npx playwright test --grep="$GREP_TAG"
+            npx playwright test --grep="$GREP_TAG" --config=playwright.service.config.ts --workers=5
           fi
 
       - name: Generate Allure Report
